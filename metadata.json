@@ -1,0 +1,5 @@
+{
+  "name": "LureCraft AI",
+  "description": "A POC fishing bait customizer featuring an HTML5 Canvas editor and Gemini-powered design assistance.",
+  "requestFramePermissions": []
+}
